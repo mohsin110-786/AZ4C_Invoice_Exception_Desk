@@ -1,0 +1,3 @@
+# No external dependencies required for the core matching engine (uses Python standard library).
+# Added pytest for running the test suite.
+pytest==8.3.4
